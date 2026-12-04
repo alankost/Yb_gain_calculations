@@ -1,164 +1,563 @@
 annotated-types==0.8.0
+    # via pydantic
 anyio==4.16.0
+    # via
+    #   httpx
+    #   jupyter-server
+    #   starlette
+    #   watchfiles
 anywidget==0.11.0
+    # via pygwalker
 appdirs==1.4.4
+    # via pygwalker
+appnope==1.0.0 ; sys_platform == 'darwin'
+    # via ipykernel
 argon2-cffi==25.1.0
+    # via jupyter-server
 argon2-cffi-bindings==26.2.0
+    # via argon2-cffi
 arrow==1.4.0
+    # via
+    #   isoduration
+    #   pygwalker
 astor==0.8.1
+    # via pygwalker
 asttokens==3.0.2
+    # via stack-data
 async-lru==2.4.0
+    # via jupyterlab
 attrs==26.1.0
+    # via
+    #   jsonschema
+    #   referencing
 babel==2.18.0
+    # via jupyterlab-server
 backoff==2.2.1
+    # via
+    #   kanaries-track
+    #   segment-analytics-python
 beautifulsoup4==4.15.0
+    # via nbconvert
 bleach==6.4.0
+    # via nbconvert
 cachetools==8.0.2
+    # via
+    #   pygwalker
+    #   solara-ui
 certifi==2026.11.20
+    # via
+    #   httpcore
+    #   httpx
+    #   requests
 cffi==2.1.1
+    # via
+    #   argon2-cffi-bindings
+    #   pyzmq
 charset-normalizer==3.5.2
+    # via requests
 click==8.5.1
-colorama==0.4.6
+    # via
+    #   marimo
+    #   rich-click
+    #   solara-server
+    #   uvicorn
+colorama==0.4.6 ; sys_platform == 'win32'
+    # via
+    #   ipython
+    #   rich-click
 comm==0.2.3
+    # via
+    #   ipykernel
+    #   ipywidgets
 contourpy==1.4.0
+    # via matplotlib
 cycler==0.12.1
+    # via matplotlib
 dateutils==0.6.12
+    # via kanaries-track
 debugpy==1.8.22
+    # via ipykernel
 defusedxml==0.7.1
+    # via nbconvert
 docutils==0.23
+    # via marimo
 duckdb==1.5.6
+    # via pygwalker
 et-xmlfile==2.0.0
+    # via openpyxl
 executing==2.3.0
+    # via
+    #   solara-ui
+    #   stack-data
 fastjsonschema==2.22.3
+    # via nbformat
 filelock==4.3.2
+    # via solara-server
 fonttools==4.68.0
+    # via matplotlib
 fqdn==1.6.0
+    # via jsonschema
 gw-dsl-parser==0.1.49.1
+    # via pygwalker
 h11==0.16.0
+    # via
+    #   httpcore
+    #   uvicorn
 httpcore==1.0.9
+    # via httpx
 httpx==0.28.1
+    # via jupyterlab
 humanize==4.17.0
+    # via solara-ui
 idna==3.20
+    # via
+    #   anyio
+    #   httpx
+    #   jsonschema
+    #   requests
 import-ipynb==0.2.1
+    # via yb-gain-calculations
 ipykernel==7.4.0
+    # via
+    #   jupyter
+    #   jupyter-console
+    #   jupyterlab
+    #   solara-server
+    #   yb-gain-calculations
 ipylab==1.0.0
+    # via pygwalker
 ipympl==0.10.0
+    # via yb-gain-calculations
 ipython==9.18.1
+    # via
+    #   import-ipynb
+    #   ipykernel
+    #   ipympl
+    #   ipywidgets
+    #   jupyter-console
+    #   pygwalker
 ipython-pygments-lexers==1.1.1
+    # via ipython
 ipyvue==3.1.1
+    # via
+    #   ipyvuetify
+    #   solara-ui
 ipyvuetify==3.1.1
+    # via solara-ui
 ipywidgets==8.1.9
+    # via
+    #   anywidget
+    #   ipylab
+    #   ipympl
+    #   ipyvue
+    #   jupyter
+    #   pygwalker
+    #   reacton
+    #   solara-ui
+    #   yb-gain-calculations
 isoduration==20.11.0
+    # via jsonschema
 itsdangerous==2.2.0
+    # via marimo
 jedi==0.20.1
+    # via
+    #   ipython
+    #   marimo
 jinja2==3.1.6
+    # via
+    #   jupyter-server
+    #   jupyterlab
+    #   jupyterlab-server
+    #   nbconvert
+    #   pygwalker
+    #   solara-server
 json5==0.17.3
+    # via jupyterlab-server
 jsonpointer==3.12
+    # via jsonschema
 jsonschema==4.26.0
+    # via
+    #   jupyter-events
+    #   jupyterlab-server
+    #   nbformat
 jsonschema-specifications==2025.9.1
+    # via jsonschema
 jupyter==1.1.1
+    # via yb-gain-calculations
 jupyter-builder==1.3.0
+    # via
+    #   jupyterlab
+    #   notebook
 jupyter-client==8.10.0
+    # via
+    #   ipykernel
+    #   jupyter-console
+    #   jupyter-server
+    #   nbclient
+    #   solara-server
 jupyter-console==6.6.3
+    # via jupyter
 jupyter-core==5.9.1
+    # via
+    #   ipykernel
+    #   jupyter-builder
+    #   jupyter-client
+    #   jupyter-console
+    #   jupyter-server
+    #   jupyterlab
+    #   nbclient
+    #   nbconvert
+    #   nbformat
 jupyter-events==0.12.1
+    # via jupyter-server
 jupyter-lsp==2.3.1
+    # via jupyterlab
 jupyter-server==2.21.1
+    # via
+    #   jupyter-lsp
+    #   jupyterlab
+    #   jupyterlab-server
+    #   notebook
+    #   notebook-shim
 jupyter-server-terminals==0.5.4
+    # via jupyter-server
 jupyterlab==4.6.6
+    # via
+    #   jupyter
+    #   notebook
+    #   variable-inspector
 jupyterlab-pygments==0.3.0
+    # via nbconvert
 jupyterlab-server==2.28.1
+    # via
+    #   jupyterlab
+    #   notebook
 jupyterlab-widgets==3.0.17
+    # via ipywidgets
 kanaries-track==0.0.5
+    # via pygwalker
 kiwisolver==1.5.1
+    # via matplotlib
 lark==1.3.1
+    # via rfc3987-syntax
 llvmlite==0.50.0
-loro==1.18.0
+    # via numba
+loro==1.18.0 ; python_full_version < '3.15' and sys_platform != 'android' and sys_platform != 'emscripten'
+    # via marimo
 marimo==0.25.2
+    # via yb-gain-calculations
 markdown==3.11.3
+    # via
+    #   marimo
+    #   pymdown-extensions
+    #   solara-ui
 markdown-it-py==4.3.0
+    # via rich
 markupsafe==3.0.4
+    # via
+    #   jinja2
+    #   nbconvert
 matplotlib==3.11.2
+    # via
+    #   ipympl
+    #   yb-gain-calculations
 matplotlib-inline==0.2.2
+    # via
+    #   ipykernel
+    #   ipython
 mdurl==0.1.2
+    # via markdown-it-py
 mistune==3.4.0
+    # via nbconvert
 monotonic==1.6
+    # via segment-analytics-python
 msgspec==0.22.0
+    # via marimo
 narwhals==2.29.0
+    # via marimo
 nbclient==0.11.0
+    # via nbconvert
 nbconvert==7.17.2
+    # via
+    #   jupyter
+    #   jupyter-server
 nbformat==5.11.1
+    # via
+    #   import-ipynb
+    #   jupyter-server
+    #   nbclient
+    #   nbconvert
+    #   solara-server
 nest-asyncio2==1.7.4
+    # via ipykernel
 notebook==7.6.5
+    # via jupyter
 notebook-shim==0.2.4
+    # via
+    #   jupyterlab
+    #   notebook
 numba==0.68.1
+    # via yb-gain-calculations
 numpy==2.5.5
+    # via
+    #   contourpy
+    #   ipympl
+    #   matplotlib
+    #   numba
+    #   pandas
+    #   pygwalker
+    #   scipy
+    #   solara-ui
 openpyxl==3.1.5
+    # via yb-gain-calculations
 packaging==26.3
+    # via
+    #   ipykernel
+    #   jupyter-events
+    #   jupyter-server
+    #   jupyterlab
+    #   jupyterlab-server
+    #   marimo
+    #   matplotlib
+    #   nbconvert
+    #   pygwalker
 pandas==3.1.1
+    # via
+    #   pygwalker
+    #   yb-gain-calculations
 pandocfilters==1.5.1
+    # via nbconvert
 parso==0.8.7
+    # via jedi
+pexpect==4.9.0 ; sys_platform != 'emscripten' and sys_platform != 'win32'
+    # via ipython
 pillow==13.0.0
+    # via
+    #   ipympl
+    #   matplotlib
+    #   solara-ui
 platformdirs==4.14.8
+    # via jupyter-core
 prometheus-client==0.26.0
+    # via jupyter-server
 prompt-toolkit==3.0.53
+    # via
+    #   ipython
+    #   jupyter-console
 psutil==7.2.2
+    # via
+    #   ipython
+    #   marimo
+    #   pygwalker
 psygnal==0.17.0
+    # via anywidget
+ptyprocess==0.7.0 ; os_name != 'nt' or (sys_platform != 'emscripten' and sys_platform != 'win32')
+    # via
+    #   pexpect
+    #   terminado
 pure-eval==0.2.4
+    # via stack-data
 pyarrow==26.0.1
-pycparser==3.12
+    # via pygwalker
+pycparser==3.12 ; implementation_name != 'PyPy'
+    # via cffi
 pydantic==2.14.4
+    # via pygwalker
 pydantic-core==2.50.5
+    # via pydantic
 pygments==2.21.0
+    # via
+    #   ipython
+    #   ipython-pygments-lexers
+    #   jupyter-console
+    #   marimo
+    #   nbconvert
+    #   rich
+    #   solara-ui
 pygwalker==0.5.0.1
+    # via yb-gain-calculations
 pymdown-extensions==11.0.2
+    # via
+    #   marimo
+    #   solara-ui
 pyparsing==3.3.3
+    # via matplotlib
 python-dateutil==2.9.0.post0
+    # via
+    #   arrow
+    #   dateutils
+    #   jupyter-client
+    #   matplotlib
+    #   pandas
+    #   segment-analytics-python
 python-json-logger==4.2.0
+    # via jupyter-events
 python-multipart==0.0.34
+    # via marimo
 pytz==2026.6
-pywinpty==3.1.2
+    # via
+    #   dateutils
+    #   pygwalker
+pywinpty==3.1.2 ; os_name == 'nt'
+    # via
+    #   jupyter-server
+    #   jupyter-server-terminals
+    #   terminado
 pyyaml==6.0.4
+    # via
+    #   jupyter-events
+    #   marimo
+    #   pymdown-extensions
 pyzmq==27.3.0
+    # via
+    #   ipykernel
+    #   jupyter-client
+    #   jupyter-console
+    #   jupyter-server
+    #   marimo
 reacton==1.11.3
+    # via solara-ui
 referencing==0.37.0
+    # via
+    #   jsonschema
+    #   jsonschema-specifications
+    #   jupyter-events
 requests==2.34.2
+    # via
+    #   jupyterlab-server
+    #   kanaries-track
+    #   pygwalker
+    #   segment-analytics-python
+    #   solara-ui
 rfc3339-validator==0.1.4
+    # via
+    #   jsonschema
+    #   jupyter-events
 rfc3986-validator==0.1.1
+    # via
+    #   jsonschema
+    #   jupyter-events
 rfc3987-syntax==1.1.0
+    # via jsonschema
 rich==15.0.0
+    # via rich-click
 rich-click==1.9.9
+    # via solara-server
 rpds-py==2026.9.1
+    # via
+    #   jsonschema
+    #   referencing
 scipy==1.18.1
+    # via yb-gain-calculations
 segment-analytics-python==2.2.3
+    # via pygwalker
 send2trash==2.2.0
+    # via jupyter-server
 six==1.17.0
+    # via
+    #   python-dateutil
+    #   rfc3339-validator
 solara==1.66.3
+    # via yb-gain-calculations
 solara-server==1.66.3
+    # via solara
 solara-ui==1.66.3
+    # via
+    #   solara
+    #   solara-server
 soupsieve==4.1.3
+    # via beautifulsoup4
 sqlalchemy==2.1.9
+    # via pygwalker
 sqlglot==30.33.0
+    # via pygwalker
 stack-data==0.6.3
+    # via ipython
 starlette==1.10.0
+    # via
+    #   marimo
+    #   solara-server
 terminado==0.18.1
+    # via
+    #   jupyter-server
+    #   jupyter-server-terminals
 tinycss2==1.5.1
+    # via bleach
 tomlkit==0.15.2
+    # via marimo
 tornado==6.6.1
+    # via
+    #   ipykernel
+    #   jupyter-client
+    #   jupyter-server
+    #   jupyterlab
+    #   notebook
+    #   terminado
 traitlets==5.16.1
+    # via
+    #   ipykernel
+    #   ipympl
+    #   ipython
+    #   ipywidgets
+    #   jupyter-builder
+    #   jupyter-client
+    #   jupyter-console
+    #   jupyter-core
+    #   jupyter-events
+    #   jupyter-server
+    #   jupyterlab
+    #   matplotlib-inline
+    #   nbclient
+    #   nbconvert
+    #   nbformat
+    #   pygwalker
 typing-extensions==4.16.0
+    # via
+    #   anyio
+    #   anywidget
+    #   beautifulsoup4
+    #   jupyter-client
+    #   pydantic
+    #   pydantic-core
+    #   pygwalker
+    #   reacton
+    #   sqlalchemy
+    #   typing-inspection
 typing-inspection==0.4.5
+    # via pydantic
 tzdata==2026.6
+    # via
+    #   arrow
+    #   pandas
 uri-template==1.3.0
+    # via jsonschema
 urllib3==2.8.0
+    # via requests
 uvicorn==0.54.0
+    # via
+    #   marimo
+    #   solara-server
 variable-inspector==1.4.4
+    # via yb-gain-calculations
 wasmtime==51.0.0
+    # via gw-dsl-parser
 watchdog==7.1.1
+    # via solara-server
 watchfiles==1.3.0
+    # via solara-server
 wcwidth==0.9.4
+    # via prompt-toolkit
 webcolors==25.10.0
+    # via jsonschema
 webencodings==0.6.1
+    # via
+    #   bleach
+    #   tinycss2
 websocket-client==1.9.2
+    # via jupyter-server
 websockets==17.4
+    # via
+    #   marimo
+    #   solara-server
 widgetsnbextension==4.0.16
+    # via ipywidgets

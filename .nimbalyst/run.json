@@ -1,0 +1,11 @@
+{
+  "targets": [
+    {
+      "id": "jupyter",
+      "name": "Jupyter server (.venv)",
+      "command": "uv run jupyter server --config=\"$HOME/.jupyter/yb_gain_server_config.py\" --no-browser --ip=127.0.0.1 --port=8889 --ServerApp.root_dir=\"$PWD\"",
+      "port": 8889,
+      "url": "http://127.0.0.1:8889"
+    }
+  ]
+}
