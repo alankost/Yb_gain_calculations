@@ -37,4 +37,4 @@ def FiberSpecsPanel():
                 solara.InputFloat(name, value=r, continuous_update=False)
         solara.Button("Reset to defaults", on_click=reset_to_defaults)
         solara.Markdown(f"**Values:** {load_fiber_specs()}")
-display(FiberSpecsPanel())
+# display(FiberSpecsPanel())

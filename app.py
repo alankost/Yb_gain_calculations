@@ -7,4 +7,4 @@ def Page():
     solara.Title("Yb Fiber Amplifier")
     with solara.Column():
         FiberSpecsPanel()
-        SimConfigPanel()
+#   SimConfigPanel()
