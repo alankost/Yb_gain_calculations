@@ -16,6 +16,7 @@ dependencies = [
     "openpyxl>=3.1.5",
     "pandas>=3.1.1",
     "pygwalker>=0.5.0.1",
+    "pympler>=1.1",
     "scipy>=1.18.1",
     "solara>=1.66.3",
     "variable-inspector>=1.4.4",
